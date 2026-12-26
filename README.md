@@ -24,6 +24,8 @@
 
 ## 安装
 
+如果只是想先体验工作流、查经验库或跑一遍自查账本，可以先在浏览器里[在线运行角色绑定、修形与动画技能](https://socialistic.ai/zh/skill/character-rig-craft-a23055?utm_source=github&utm_medium=readme&utm_campaign=20261221-design-skills&utm_content=hyperlink)，不用先改名放进本地目录；需要在本地配合 Blender 跑工程时，再按下面步骤安装：
+
 1. 点页面上的 **Code → Download ZIP**，解压。
 2. 把解压出来的文件夹改名为 `character-rig-craft`（去掉末尾的 `-main`）。
 3. 放到下面任一位置，让 `SKILL.md` 正好在这一层：
